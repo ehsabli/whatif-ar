@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ehsabli.github.io/whatif-ar/sitemap.xml
